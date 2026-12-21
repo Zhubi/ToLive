@@ -20,7 +20,6 @@
 <div><h1>Turn a video into a Live Photo.</h1>
 <p>Keep the head tilt, the blink, the first step. Pick a moment from your video and save it in Photos or play it on your iPhone Lock Screen.</p>
 <a class="get" href="https://apps.apple.com/us/app/live-photo-wallpaper-tolive/id6759820163?uo=4">View on the App Store ↗</a>
-<small><a href="https://apps.apple.com/cn/app/id6759820163" lang="zh-Hans">中国大陆 App Store ↗</a></small>
 <small>Try one video-to-Live-Photo conversion up to 3 seconds.<br>Unlock Pro with a one-time purchase.</small></div>
 <img src="wallpaper.png" alt="A puppy video displayed as an iPhone Lock Screen wallpaper">
 </header>
@@ -53,4 +52,12 @@
 <a class="get" href="https://apps.apple.com/us/app/live-photo-wallpaper-tolive/id6759820163?uo=4">Get ToLive ↗</a></div></section>
 </main>
 <footer>ToLive <a href="Privacy_policy.html">Privacy policy</a><a href="Disclamier.html">Disclaimer</a></footer>
+<script>
+const language = navigator.language || '';
+if (/^zh(?:-Hans)?(?:-CN)?$/i.test(language)) {
+  for (const link of document.querySelectorAll('a.get')) {
+    link.href = 'https://apps.apple.com/cn/app/id6759820163';
+  }
+}
+</script>
 </body></html>
